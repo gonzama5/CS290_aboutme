@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Platypi:ital,wght@0,300..800;1,300..800&display=swap');
+
+body {
+    font-family: "Platypi", sans-serif;
+}
+
+footer {
+    text-align: center;
+    background-color: black;
+    color: white;
+}
+
+p {
+    text-align: center;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    text-align: center;
+}
+
+.card-header {
+    text-align: center;
+}
+
+.container {
+    margin-top: 2%;
+    margin-bottom: 5%;
+}
+
+.with-border,
+.card {
+    border: 2px solid black;
+    border-radius: 5px;
+    margin-top: 2%;
+}
+
+a:hover {
+    color: red;
+}
+
+a {
+    color: #001861;
+    text-decoration: underline;
+}
+
+.img-fluid {
+    max-width: 30%;
+    margin-top: 2%;
+}
+
+.table-bordered {
+    color: black;
+}
+
+caption {
+    color: black;
+}
